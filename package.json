@@ -21,21 +21,29 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@astrojs/node": "11.1.14",
-    "astro": "7.4.13"
+    "@astrojs/node": "11.2.2",
+    "astro": "7.5.3"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@stylistic/eslint-plugin": "6.0.1",
+    "@stylistic/eslint-plugin": "6.1.1",
     "@tailwindcss/vite": "4.3.5",
-    "@vitest/coverage-v8": "5.1.1",
-    "eslint": "10.15.0",
-    "eslint-plugin-astro": "3.2.1",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "10.17.0",
+    "eslint-plugin-astro": "3.2.3",
     "happy-dom": "21.0.4",
     "husky": "9.1.7",
-    "secretlint": "14.1.0",
+    "secretlint": "15.5.0",
     "tailwindcss": "4.3.5",
-    "typescript-eslint": "8.74.0",
-    "vitest": "5.1.1"
+    "typescript-eslint": "8.79.0",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "css-select": "7.0.0",
+    "css-what": "8.1.0",
+    "domutils": "4.1.2"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
   }
 }
